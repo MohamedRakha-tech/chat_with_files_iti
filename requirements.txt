@@ -1,0 +1,23 @@
+fastapi>=0.115.0
+uvicorn[standard]
+python-multipart
+python-dotenv
+
+# LangChain
+langchain
+langchain-openai
+langchain-google-genai
+langchain-community
+langchain-text-splitters
+
+# MongoDB
+pymongo
+
+# Document loaders
+pypdf
+python-docx
+docx2txt
+
+# Utilities
+aiofiles
+numpy
